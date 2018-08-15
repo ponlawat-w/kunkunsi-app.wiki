@@ -22,8 +22,8 @@
 
 ## お問い合わせ
 
-**メール：**GitHubの[プロフィールページ](https://github.com/ponlawat-w)にメールアドレスが書いてあります。
+**メール：** GitHubの[プロフィールページ](https://github.com/ponlawat-w)にメールアドレスが書いてあります。
 
-**Twitter：**[@ivetren](https://twitter.com/ivetren)
+**Twitter：** [@ivetren](https://twitter.com/ivetren)
 
 # にふぇーでびたん
